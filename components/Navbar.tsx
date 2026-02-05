@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X, Moon, Sun } from 'lucide-react';
 import { NAV_LINKS } from '../constants';
 import { motion, AnimatePresence } from 'framer-motion';
+import logo from '../GNBPlogo.png';
 
 interface NavbarProps {
   toggleTheme: () => void;
@@ -47,7 +48,7 @@ const Navbar: React.FC<NavbarProps> = ({ toggleTheme, isDark, onDonateClick }) =
           {/* Logo */}
           <a href="#home" className="relative block">
              <img 
-               src="./GNBPlogo.png" 
+               src={logo} 
                alt="Global Network for Better Planet" 
                className="h-16 w-auto object-contain"
              />
